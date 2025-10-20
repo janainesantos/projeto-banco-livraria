@@ -101,3 +101,6 @@ ORDER BY ped.data_pedido DESC;
 
 -- c) Selecionar livros com preço acima de R$ 40,00
 SELECT titulo, preco FROM Produtos WHERE preco > 40.00;
+
+-- Fim do script.
+
